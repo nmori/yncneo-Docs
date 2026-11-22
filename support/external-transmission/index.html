@@ -16,7 +16,7 @@
         <link rel="prev" href="../../system_info/">
       
       
-        <link rel="next" href="../../licensing/">
+        <link rel="next" href="../eula-notice/">
       
       
         
@@ -405,6 +405,8 @@
       
         
       
+        
+      
     
     
     
@@ -742,6 +744,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../eula-notice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    使用許諾契約書の改定
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -11551,28 +11581,22 @@
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>共用翻訳サーバ</strong><br>運用：開発者<br>置き場所：Google Cloud（Google LLC）、Amazon Web Services（Amazon Web Services, Inc.）</td>
+<td style="text-align: left;"><strong>共用翻訳サーバ</strong><br>運用：開発者<br>置き場所：Google Cloud（Google LLC。Cloud Run、東京）</td>
 <td style="text-align: left;">翻訳する文字、翻訳元と翻訳先の言語、<strong>ゆかコネの版</strong>、支援の段階</td>
 <td style="text-align: left;">翻訳、版ごとの利用件数の集計、障害の調査<br>（「代わりの翻訳」の既定です。選んだ翻訳エンジンで訳せなかった文は、<strong>自分の API キーを使っていても</strong>ここへ送ることがあります）</td>
 <td style="text-align: left;">代わりの翻訳として送らないようにするには、「代わりの翻訳」を <strong>翻訳しない</strong> か PC の中の翻訳にします（<strong>このパソコンの中だけで動かす</strong> のボタンでもなります）。<br>または、<strong>共用サーバを使わない (オプトアウト)</strong> をオン（v3.2.7 から）。<br>共用翻訳を自分で選んでいるときは、翻訳エンジンをほかのものにします</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>言語推定サーバ</strong><br>運用：開発者<br>置き場所：Google Cloud（Google LLC）</td>
+<td style="text-align: left;"><strong>言語推定サーバ</strong><br>運用：開発者<br>置き場所：Google Cloud（Google LLC。Cloud Run、東京）</td>
 <td style="text-align: left;">何語かを調べる文字、<strong>ゆかコネの版</strong>、支援の段階</td>
 <td style="text-align: left;">文が何語かの判定、版ごとの利用件数の集計、障害の調査<br>（一部のプラグイン（翻訳サーバ、Twitch のチャット翻訳、MCP サーバなど）が言語の判定を求め、PC の中で決まらなかったときだけ。<strong>自分の API キーを使っていても送ることがあります</strong>。本体の翻訳では使っていません）</td>
 <td style="text-align: left;"><strong>共用サーバを使わない (オプトアウト)</strong> をオン（v3.2.7 から。<strong>このパソコンの中だけで動かす</strong> のボタンでは止まりません）</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>感情判定サーバ</strong><br>運用：開発者<br>置き場所：Amazon Web Services（Amazon Web Services, Inc.）</td>
-<td style="text-align: left;">感情を調べる文字</td>
-<td style="text-align: left;">文の感情の判定（感情の判定を求めるプラグインを使ったときだけ。ゆかコネに付いているプラグインは使っていません）</td>
-<td style="text-align: left;">感情の判定を使うプラグインを入れないか、止めます</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>支援モードの中継サーバ</strong><br>運用：開発者<br>置き場所：Cloudflare（Cloudflare, Inc.）</td>
-<td style="text-align: left;">支援コード（登録のときだけ）、登録のときに作る端末の番号と署名、翻訳する文字、翻訳元と翻訳先の言語</td>
-<td style="text-align: left;">支援者の確認、月ごとの使用量の計算、開発者が契約している翻訳サービス（Google Cloud Translation、Microsoft Translator、DeepL、NAVER Papago、OpenAI）への中継<br>（支援コードを登録して、支援モードの翻訳を使うときだけ）</td>
-<td style="text-align: left;">支援コードを登録しなければ送りません</td>
+<td style="text-align: left;"><strong>支援モードの中継サーバ</strong><br>運用：開発者<br>置き場所：Cloudflare Workers（Cloudflare, Inc.）</td>
+<td style="text-align: left;">支援コード（登録のときだけ）、登録のときに作る端末の番号と署名（登録しているときは起動したときにも送ります）、翻訳や判定をする文字、翻訳元と翻訳先の言語</td>
+<td style="text-align: left;">支援者の確認、月ごとの使用量の計算、開発者が契約しているサービスへの中継<br>（中継先：Google Cloud Translation、Microsoft Translator、DeepL、NAVER Papago、OpenAI、Amazon Translate（東京・フランクフルト）、Amazon Comprehend（文の感情の判定））<br>（翻訳は、支援コードを登録して、支援モードの翻訳を使うときだけ。文の感情の判定は、感情の判定を求めるプラグインを使ったときに送ります。付属のプラグインは使っていません）</td>
+<td style="text-align: left;">翻訳は、支援コードを登録しなければ送りません。感情の判定は、感情の判定を使うプラグインを入れないか、止めます</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>ブラウザ音声認識のページ</strong>（yukari-connect.app）<br>運用：開発者</td>
@@ -11598,6 +11622,12 @@
 <td style="text-align: left;">PC の時計のずれの確認</td>
 <td style="text-align: left;">止める設定はありません。中身は送らず、届かないときは PC の時計のまま動きます</td>
 </tr>
+<tr>
+<td style="text-align: left;"><strong>インフォグラフィックス用サーバ</strong><br>置き場所：Google Cloud（Google LLC。Cloud Run）</td>
+<td style="text-align: left;">登録した利用者の番号と鍵、認識した文字</td>
+<td style="text-align: left;">インフォグラフィックスの作成（プラグインを使い、登録したときだけ）</td>
+<td style="text-align: left;">プラグインを使わないか、登録しなければ送りません</td>
+</tr>
 </tbody>
 </table>
 <div class="admonition info">
@@ -11606,8 +11636,6 @@
 声の認識は、ブラウザ（Google Chrome・Microsoft Edge など）の音声認識の機能で行います。
 <strong>声はブラウザの提供者のサーバへ送られ</strong>、その提供者のプライバシーポリシーで扱われます。</p>
 </div>
-<!-- TODO(開発者に確認): インフォグラフィックス用サーバ（Google Cloud Run。送信する情報：登録した利用者の番号と鍵、認識した文字。目的：インフォグラフィックスの作成）は、運用者の確認がとれるまで載せない -->
-
 <h3 id="startup">起動したときなどの通信<a class="headerlink" href="#startup" title="Permanent link">&para;</a></h3>
 <p>上の表のほかに、次の通信をします。<strong>声や字幕の文字は送りません。</strong></p>
 <table>
@@ -11833,13 +11861,13 @@
         
         
           
-          <a href="../../licensing/" class="md-footer__link md-footer__link--next" aria-label="次: ライセンス表記">
+          <a href="../eula-notice/" class="md-footer__link md-footer__link--next" aria-label="次: 使用許諾契約書の改定">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 次
               </span>
               <div class="md-ellipsis">
-                ライセンス表記
+                使用許諾契約書の改定
               </div>
             </div>
             <div class="md-footer__button md-icon">
