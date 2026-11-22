@@ -401,6 +401,8 @@
       
         
       
+        
+      
     
     
     
@@ -580,6 +582,34 @@
     
   
     利用規約
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../support/external-transmission/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    外部送信について
   
 
     
@@ -12788,20 +12818,20 @@
 </thead>
 <tbody>
 <tr>
-<td>.NET Framework</td>
-<td>Windows設定 → アプリ → オプション機能 → .NET Framework 4.8が有効か確認</td>
+<td>.NET 10</td>
+<td>v3.0 は .NET 10 デスクトップ ランタイムで動きます。無いと言われたら、インストーラをもう一度実行（無ければインストーラが入れます）</td>
 </tr>
 <tr>
 <td>管理者権限</td>
-<td>YNC_Neo.exe を右クリック → プロパティ → 互換性タブ → 「管理者として実行」にチェック</td>
+<td>スタート メニューの「ゆかりねっとコネクターNEO」を右クリック → その他 → 「管理者として実行」</td>
 </tr>
 <tr>
 <td>アンチウイルス</td>
 <td>セキュリティソフトでブロックされていないか確認、除外リストに追加</td>
 </tr>
 <tr>
-<td>展開方法</td>
-<td>ZIPファイルを「すべて展開」で解凍したか確認（直接開くと動作しない）</td>
+<td>インストールの仕方</td>
+<td>配布の ZIP を「すべて展開」してから、出てきたインストーラ（YNCNEO_v&lt;版&gt;.exe）を実行したか確認（ZIP の中から直接開くと動作しない）</td>
 </tr>
 </tbody>
 </table>
@@ -13475,13 +13505,13 @@ v2.3 の設定ファイルを探し、v3.0 の形に直して取り込みます�
   AssistantSeika とブラウザ読み上げは通知そのものが無いため同期しません</li>
 </ul>
 <h3 id="q_27">Q. 容量はどれくらい / ランタイムを入れろと言われる<a class="headerlink" href="#q_27" title="Permanent link">&para;</a></h3>
-<p><strong>A.</strong> 展開後でおよそ 1GB です。<strong>v2.3 より小さくなっています。</strong></p>
-<p>.NET 10 のランタイムを同梱するぶんは増えていますが、内蔵ブラウザを使う 4 本が
+<p><strong>A.</strong> インストール後でおよそ 1GB です。<strong>v2.3 より小さくなっています。</strong></p>
+<p>内蔵ブラウザを使う 4 本が
 Chromium の同梱をやめて WebView2 に変わったため（<code>Plugin_Browser</code> / <code>Plugin_ComScr</code> /
 <code>Plugin_ClusterTrigger</code> は約 354MB → 約 1.7MB、<code>Plugin_NicoNama</code> は約 365MB → 約 11.9MB）、
-差し引きで減っています。</p>
-<p>ランタイムを同梱しているので「.NET をインストールしてください」とは言われません。
-言われた場合は、展開が途中で失敗している可能性があります。</p>
+小さくなっています。</p>
+<p>動かすのに要る .NET 10 のランタイムは、PC に無ければインストーラが入れます。
+「.NET をインストールしてください」と言われた場合は、インストーラをもう一度実行してください。</p>
 <hr />
 <h2 id="_2">問い合わせ先<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
 <table>

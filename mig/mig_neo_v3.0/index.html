@@ -401,6 +401,8 @@
       
         
       
+        
+      
     
     
     
@@ -580,6 +582,34 @@
     
   
     利用規約
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../support/external-transmission/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    外部送信について
   
 
     
@@ -11279,18 +11309,19 @@
 </div>
 <hr />
 <h1 id="1">1. かんたん版：これだけやれば動きます<a class="headerlink" href="#1" title="Permanent link">&para;</a></h1>
-<h2 id="1_1">ステップ 1. 別のフォルダに入れる<a class="headerlink" href="#1_1" title="Permanent link">&para;</a></h2>
-<p>v3.0 は v2.3 と<strong>同じフォルダに上書きしないでください</strong>。中身の構成が変わっています。</p>
+<h2 id="1_1">ステップ 1. インストーラで入れる<a class="headerlink" href="#1_1" title="Permanent link">&para;</a></h2>
+<p>v3.0 は v2.3 と<strong>同じフォルダに入れないでください</strong>。中身の構成が変わっています。</p>
 <ol>
 <li><a href="../../download/">ダウンロード</a>ページから v3.0 の ZIP を落とします</li>
-<li>v2.3 とは<strong>別の新しいフォルダ</strong>に展開します（例：<code>C:\YNC_Neo_v30</code>）</li>
-<li>その中の <code>YNC_Neo.exe</code> を起動します</li>
+<li>ZIP を右クリックして <strong>すべて展開</strong> を押し、出てきた <strong><code>YNCNEO_v&lt;版&gt;.exe</code></strong>（インストーラ）を起動します</li>
+<li>画面に沿って進めます。インストール先は既定（<code>C:\Program Files\YNC_Neo</code>）のままにして、v2.3 のフォルダに変えないでください</li>
+<li>最後の画面で <strong>ゆかりねっとコネクターNEO を実行する</strong> にチェックが入っていれば、そのまま起動します。次からは、スタート メニューの <strong>ゆかりねっとコネクターNEO</strong> から起動します</li>
 </ol>
 <div class="admonition info">
 <p class="admonition-title">容量は v2.3 より小さくなりました</p>
-<p>v3.0 は動かすのに必要な部品（.NET 10 ランタイム）を全部持っています。
-そのぶんは増えていますが、<strong>内蔵ブラウザを使う 4 つのプラグインが
-Chromium の同梱をやめて WebView2 に変わった</strong>ため、差し引きで小さくなりました。</p>
+<p>動かすのに必要な部品（.NET 10 ランタイムなど）は、PC に無ければインストーラが入れます。
+<strong>内蔵ブラウザを使う 4 つのプラグインが
+Chromium の同梱をやめて WebView2 に変わった</strong>ため、v2.3 より小さくなりました。</p>
 <table>
 <thead>
 <tr>
@@ -11322,7 +11353,7 @@ Chromium の同梱をやめて WebView2 に変わった</strong>ため、差し�
 </tr>
 </tbody>
 </table>
-<p>展開後はおよそ 1GB です。「.NET をインストールしてください」と言われることはありません。</p>
+<p>インストール後はおよそ 1GB です。</p>
 </div>
 <h2 id="2">ステップ 2. 設定を取り込む<a class="headerlink" href="#2" title="Permanent link">&para;</a></h2>
 <p>初回起動のとき、v2.3 の設定を<strong>自動で探して読み込みます</strong>。
@@ -11476,7 +11507,7 @@ Chromium の同梱をやめて WebView2 に変わった</strong>ため、差し�
 <h2 id="2-1-net-framework-48-net-10">2-1. 土台が .NET Framework 4.8 → .NET 10 になりました<a class="headerlink" href="#2-1-net-framework-48-net-10" title="Permanent link">&para;</a></h2>
 <h3 id="_3">配布の形が変わった<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
 <p>v2.3 は Windows に標準で入っている .NET Framework 4.8 の上で動いていました。
-.NET 10 は標準では入っていないため、<strong>ランタイムを同梱した「自己完結型」</strong>で配布しています。</p>
+.NET 10 は Windows に標準では入っていないため、<strong>PC に無ければインストーラが .NET 10 デスクトップ ランタイムを入れます</strong>。</p>
 <table>
 <thead>
 <tr>
@@ -11489,17 +11520,17 @@ Chromium の同梱をやめて WebView2 に変わった</strong>ため、差し�
 <tr>
 <td style="text-align: left;">実行基盤</td>
 <td style="text-align: left;">.NET Framework 4.8（Windows 同梱）</td>
-<td style="text-align: left;">.NET 10（アプリに同梱）</td>
+<td style="text-align: left;">.NET 10</td>
 </tr>
 <tr>
 <td style="text-align: left;">ランタイムの導入</td>
 <td style="text-align: left;">不要</td>
-<td style="text-align: left;">不要（同梱しているため）</td>
+<td style="text-align: left;">インストーラが入れます（入らないときはインストールが止まります）</td>
 </tr>
 <tr>
 <td style="text-align: left;">配布物のサイズ</td>
 <td style="text-align: left;">—</td>
-<td style="text-align: left;">展開後でおよそ 1GB（内蔵ブラウザの Chromium 同梱が無くなったぶん、<strong>v2.3 より小さい</strong>）</td>
+<td style="text-align: left;">インストール後でおよそ 1GB（内蔵ブラウザの Chromium 同梱が無くなったぶん、<strong>v2.3 より小さい</strong>）</td>
 </tr>
 <tr>
 <td style="text-align: left;">起動する実体</td>

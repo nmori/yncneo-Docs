@@ -401,6 +401,8 @@
       
         
       
+        
+      
     
     
     
@@ -580,6 +582,34 @@
     
   
     利用規約
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../support/external-transmission/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    外部送信について
   
 
     
@@ -12160,20 +12190,19 @@
 <h3 id="_2">どの環境でうごきますか<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h3>
 <ul>
 <li>現在サポート状態にあるWindows上で動くように設計しています。</li>
-<li>Windows 8.1、10、11 を想定しています。</li>
+<li>Windows 10（バージョン 1607 以降）・11 の 64 ビット版で動きます。</li>
 <li><strong>v3.0 では、内蔵ブラウザを使う機能に WebView2 ランタイムが要ります。</strong>
-  Windows 11 は標準で入っています。Windows 10 も Microsoft Edge が入っていれば一緒に入っています。</li>
+  Windows 11 は標準で入っています。入っていないときは、インストーラが自動で入れます。</li>
 </ul>
 </div>
 <div class="admonition question">
 <p class="admonition-title">1-3　v3.0 の容量</p>
 <h3 id="v30-v23">v3.0 は v2.3 より大きくなりますか<a class="headerlink" href="#v30-v23" title="Permanent link">&para;</a></h3>
 <ul>
-<li>いいえ、<strong>小さくなります</strong>。展開後でおよそ 1GB です。</li>
-<li>v3.0 は .NET 10 のランタイムを同梱するぶん増えますが、内蔵ブラウザを使う 4 つのプラグインが
-  Chromium の同梱をやめて WebView2 に変わったため（1 本あたり約 354MB → 約 2MB）、差し引きで減りました。</li>
-<li>ランタイムを同梱しているので「.NET をインストールしてください」と言われることはありません。</li>
-<li>v2.3 と<strong>別のフォルダ</strong>に展開してください。上書きはしないでください。</li>
+<li>いいえ、<strong>小さくなります</strong>。インストール後でおよそ 1GB です。</li>
+<li>内蔵ブラウザを使う 4 つのプラグインが、Chromium の同梱をやめて WebView2 に変わったため（1 本あたり約 354MB → 約 2MB）、小さくなりました。</li>
+<li>動かすのに要る .NET 10 のランタイムなどは、PC に無ければインストーラが自動で入れます。</li>
+<li>v3.0 は v2.3 とは<strong>別の場所</strong>に入ります。インストール先を v2.3 のフォルダに変えないでください。</li>
 <li>上げる前にやることは <a href="../../../mig/mig_neo_v3.0/">v2.3 → v3.0 の移行</a> にまとまっています。</li>
 </ul>
 </div>
@@ -12189,7 +12218,7 @@
 <p class="admonition-title">1-5　v2.3 からの入れ替え</p>
 <h3 id="v23-v30">v2.3 から v3.0 へ入れ替えるには<a class="headerlink" href="#v23-v30" title="Permanent link">&para;</a></h3>
 <ul>
-<li>v2.3 の上に<strong>上書きしないでください</strong>。v3.0 は<strong>別のフォルダ</strong>に入れます。</li>
+<li>v3.0 は、インストーラで v2.3 とは<strong>別の場所</strong>に入ります。インストール先を v2.3 のフォルダに変えないでください。</li>
 <li>v2.3 をインストーラで入れている場合は、アンインストールしてから v3.0 を入れてください。</li>
 <li>設定の引き継ぎなど、入れ替える前にやることは <a href="../../../mig/mig_neo_v3.0/">v2.3 → v3.0 の移行</a> にまとまっています。</li>
 </ul>

@@ -401,6 +401,8 @@
       
         
       
+        
+      
     
     
     
@@ -580,6 +582,34 @@
     
   
     利用規約
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../support/external-transmission/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    外部送信について
   
 
     
@@ -11507,9 +11537,12 @@
 <p>ゆかコネNEO <strong>v3.0</strong> のドキュメントです（このページの画面の名前は v3.2.3 以降のものです）。</p>
 </div>
 <p>ゆかコネは、音声認識と翻訳のエンジンを<strong>自分で選べる</strong>のが良いところです。
-そして、<strong>あなたが選んだところとだけ通信します</strong>。選んでいない会社へ、声や字幕の文字を送ることはありません。</p>
+そして、基本的に<strong>あなたが選んだところとだけ通信します</strong>。
+ただし、選んだ翻訳エンジンで翻訳に失敗したときは「代わりの翻訳」（既定は開発者の共用翻訳サーバ）へ、一部のプラグインが言語の判定を求めたときは開発者の言語推定サーバへ、自分の API キーを使っていても文字を送ることがあります（くわしくは <a href="../../../support/external-transmission/">外部送信について</a>）。</p>
 <p>このページでは、機能ごとに「どこと通信するか」をまとめています。
-声も文字も外に出したくないときは、最後の「<a href="#local-only">PC の中だけで動かす</a>」の手順をどうぞ。</p>
+声も文字も外に出したくないときは、最後の「<a href="#local-only">PC の中だけで動かす</a>」の手順をどうぞ。
+送信先ごとの「送信する情報」「運用する会社」「何に使うか」の一覧は、<a href="../../../support/external-transmission/">外部送信について</a> にあります。
+この一覧は、ゆかコネの上のタブ <strong>困ったとき</strong> → <strong>法的表示</strong> の <strong>送り先の一覧を開く (ブラウザ)</strong> からも開けます（v3.2.7 から）。</p>
 <div class="admonition tip">
 <p class="admonition-title">いまの送り先は画面で確かめられます</p>
 <p>上のタブ <strong>ホーム</strong> → <strong>いまの状態</strong> の <strong>送り先</strong> の行に、「声: … ／ 文字: …」と出ます。
@@ -11541,7 +11574,7 @@
 </tr>
 <tr>
 <td style="text-align: left;">UDトーク</td>
-<td style="text-align: left;">UDトークのサービス（UDトークの規約によります）</td>
+<td style="text-align: left;">UDトークのサービス（UDトークの規約によります）。届いた文に言語が付いていないときは、先頭の 10 文字ほどを Google の言語判定へ送ります</td>
 </tr>
 <tr>
 <td style="text-align: left;">オフライン認識（VOSK・Whisper・Haas など）</td>
@@ -11594,6 +11627,15 @@
 オフライン翻訳を選んでいても、訳せなかった文は共用翻訳へ送られます。
 下の「PC の中だけで動かす」を使うと、この代わりの翻訳も止まります。</p>
 </div>
+<div class="admonition info">
+<p class="admonition-title">共用サーバへ送りたくないとき（v3.2.7 から）</p>
+<p>上のタブ <strong>音声と翻訳</strong> → <strong>翻訳する言語</strong> の、<strong>母国語設定にかかわらず、他国語で話したときは母国語に逆翻訳する</strong> のすぐ下にある <strong>共用サーバを使わない (オプトアウト)</strong> をオンにすると、開発者の共用翻訳サーバと言語推定サーバの両方へ送らなくなります。
+オンにしても動きますが、翻訳の精度が下がることがあります。支援モードの翻訳は対象外です。</p>
+<ul>
+<li>共用翻訳は「代わりの翻訳」だけでなく、<strong>翻訳1の既定</strong>でもあります。翻訳エンジンに <strong>共用翻訳</strong> を選んだ欄があるままオンにすると、<strong>その欄は訳が出なくなります</strong>。オンにするときは、その欄の翻訳エンジンをほかのものに変えてください（オンにしたときに共用翻訳を選んだ欄があれば、ゆかコネが知らせます）。</li>
+<li>オンのとき、文が何語かは、サーバへ送らずに PC の中の判定だけで決めます（かな・アラビア文字などは判定できます）。</li>
+</ul>
+</div>
 <h2 id="_4">プラグイン<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
 <p>プラグインは、<strong>オンにしたものだけ</strong>が通信します。</p>
 <table>
@@ -11636,7 +11678,7 @@
 <tr>
 <td style="text-align: left;">毎回</td>
 <td style="text-align: left;">時刻合わせ（支援の期限の確認に使います。返事の時刻を読むだけです）</td>
-<td style="text-align: left;">Cloudflare → Google → nmori.github.io の順に 1 つ</td>
+<td style="text-align: left;">yukari-connect.app（開発者のサーバ）</td>
 </tr>
 <tr>
 <td style="text-align: left;">毎回</td>
