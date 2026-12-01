@@ -753,6 +753,61 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#v3220" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.20
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v3219" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.19
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v3218" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.18
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v3217" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v3216" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.16
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#v3215" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -18593,6 +18648,61 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#v3220" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.20
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v3219" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.19
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v3218" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.18
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v3217" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v3216" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.16
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#v3215" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -25848,6 +25958,79 @@
 
 
 <h1 id="_1">更新履歴<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="v3220">v3.2.20<a class="headerlink" href="#v3220" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>・字幕）翻訳に時間がかかったとき、訳文の表示時間が短くなる件の修正
+　- 翻訳サービスが失敗してオフライン翻訳に切り替わったときなど
+　- 表示時間から差し引く翻訳の待ち時間を最大 1.5 秒までに
+・キーを押すたびにエラーログが書かれることがある件の修正
+・わんコメテンプレート生成）わんコメが起動していないときのログを 1 行に
+</code></pre></div>
+<h2 id="v3219">v3.2.19<a class="headerlink" href="#v3219" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>・わかばモード）「話す言語」を追加
+　- 日本語・英語：マイクから簡易入力で聞き取ります
+　- それ以外の言語：Chrome の音声認識を使います
+・わかばモード）入ると窓を見やすい大きさに（やめると元に戻ります）
+・オフライン認識）英語のモデル「Parakeet TDT 0.6B v2」を追加
+　- CPU でも速く動きます（約 660MB）
+　- マイプロフィールの話す言語が英語なら、簡易入力でもこのモデルを使います
+・字幕デザイン）設定のカードを隙間なく並べるように
+・字幕デザイン）「ブラウザで開く」で保存を求めないように
+　- 保存前の見た目のまま開きます
+・字幕デザイン）新しいプリセットの名前の初期値を今日の日付に
+</code></pre></div>
+<h2 id="v3218">v3.2.18<a class="headerlink" href="#v3218" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>・初心者向けの「わかばモード」を追加
+　- 上の帯の 🔰 で切り替え
+　- マイク・テンプレート・翻訳・言語など、必要なものだけを 1 枚に
+　- やめると、入る前の設定に戻ります
+　- 初めて入れた人は、わかばモードから始まります
+　- 画面の言葉は日本語・英語のみ（ほかの言語では英語で出ます）
+・音声の入れ方を一覧から選ぶように（試作）
+　- 「マイクから入力（簡易）」を追加（窓を出さずに本体の中で認識します）
+　- 選ぶとすぐ始まります。止めたいときはミュート
+　- 使うマイクを選べます。「いまの状態」にレベルも出ます
+　- 「リモートより入力」を追加（RTSP の URL から音声を受け取ります）
+　- 新しく入れたときの入れ方は「マイクから入力（簡易）」に
+・画面の中国語を簡体字・繁体字に分けた
+・画面の整理
+　- 翻訳オプションと API キーを 1 枚に
+　- ブラウザ・ネットワーク・起動とその他を「詳細設定」1 枚に
+　- 戻る／進む／元に戻すを ⋮ へ（Alt+← でも戻れます）
+　- プラグインの帯を畳めるように
+　- 「すべての項目」をタブの目次に
+・字幕デザイン）使っていない言語を、右クリックで消す・一覧から外せるように
+・字幕デザイン）空いた欄に言語を入れると、外した言語が戻ってくる件の修正
+・字幕テンプレート）3 か国語でもうるさくならないテンプレートを 3 本追加
+　- すっきり3か国語・原文が主役／色じるし／訳を順番に
+・字幕テンプレート）「ここまでのまとめ」を追加
+　- AI が話の内容を数分おきにまとめ、母国語→翻訳1〜4 の順に入れ替えて出します
+　- 配信の途中から来た人も、いま何の話か分かります
+　- 「AIフィルタ/AIアシスタント」プラグインで「まとめを作る」をオンにして使います
+・オフライン翻訳）別のモデルとポートが重なり、翻訳できないことがある件の修正
+</code></pre></div>
+<h2 id="v3217">v3.2.17<a class="headerlink" href="#v3217" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>・オフライン認識）マイクを開けないとき、原因を表示
+　- Windows のプライバシー設定で止められていれば、その場所を案内して設定を開けます
+・オフライン認識）「文字が出ないときは自動で直す」を追加（既定はオン）
+　- 声は入っているのに文字が出ないとき、聞き取りの設定を 1 段ずつ緩めます
+　- BGM や物音だけのときは変えません
+　- 「調整前に戻す」で元に戻せます
+・オフライン認識）音量ゲージを、声は緑・声でない音は橙で表示
+・セットリスト再生）「再生データを字幕に流さない」を追加
+　- 歌詞を字幕・翻訳・読み上げに送りません（リリックモーションには出ます）
+・セットリスト再生）曲の編集
+　- 拍の帯を追加（ドラッグで拍をずらす・Shift で BPM を変える）
+　- 音から BPM を推定
+　- クリップのコピー・切り取り・貼り付け・複製（Ctrl+C/X/V/D）
+・リリックモーション）
+　- 重いときは自動で軽く描くように
+　- ローマ字の崩れを修正
+　- 演出を 150 本に
+</code></pre></div>
+<h2 id="v3216">v3.2.16<a class="headerlink" href="#v3216" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>・Google 翻訳V3（支援③～）の接続先を変更
+　- 使い方・設定は変わりません
+</code></pre></div>
 <h2 id="v3215">v3.2.15<a class="headerlink" href="#v3215" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>・読み上げのタイミングを 3 つから選べるように
 　- 字幕と同期：字幕が出てから読む
