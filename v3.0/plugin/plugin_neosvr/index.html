@@ -27,7 +27,7 @@
     
     
       
-        <title>NeosVR 連携 - ゆかコネ｜リアルタイム字幕・翻訳ツール</title>
+        <title>Resonite 連携 - ゆかコネ｜リアルタイム字幕・翻訳ツール</title>
       
     
     
@@ -125,7 +125,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              NeosVR 連携
+              Resonite 連携
             
           </span>
         </div>
@@ -4272,7 +4272,7 @@
   <span class="md-ellipsis">
     
   
-    NeosVR 連携
+    Resonite 連携
   
 
     
@@ -4290,7 +4290,7 @@
   <span class="md-ellipsis">
     
   
-    NeosVR 連携
+    Resonite 連携
   
 
     
@@ -12025,7 +12025,7 @@
 
 
 
-  <h1>NeosVR 連携</h1>
+  <h1>Resonite 連携</h1>
 
 <!-- version-banner -->
 <div class="admonition info">
@@ -12034,13 +12034,13 @@
 <div class="admonition info">
 <p class="admonition-title">前提条件</p>
 <ul>
-<li><a href="https://neos.com/">NeosVR</a>が動作することが必要です</li>
+<li><a href="https://resonite.com/">Resonite</a>が動作することが必要です</li>
 <li>この機能単品では機能しません。ワールドかアバターにギミックが必要です。</li>
 </ul>
 </div>
 <h2 id="_1">このプラグインで出来ること<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
 <ul>
-<li>NeosVR内に音声認識結果、翻訳結果、トリガー信号を出すことができます。</li>
+<li>Resonite内に音声認識結果、翻訳結果、トリガー信号を出すことができます。</li>
 <li>WebSocketサーバーによるリアルタイム通信</li>
 <li>JSON・EMAPフォーマット両方対応</li>
 <li>高度なルールベース自動化システム</li>
@@ -12062,7 +12062,7 @@
 </div>
 <h3 id="_4">接続<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
 <p>ワールドから接続できる WebSocket サーバーを起動します。</p>
-<p><img alt="Resonite / NeosVR 連携の設定 - 接続" src="../images/v30/neosvr_1.png" /></p>
+<p><img alt="Resonite 連携の設定 - 接続" src="../images/v30/neosvr_1.png" /></p>
 <table>
 <thead>
 <tr>
@@ -12129,7 +12129,7 @@
 </table>
 <h3 id="_5">ルール<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
 <p>話した言葉をきっかけに、ワールドへメッセージを送ります。</p>
-<p><img alt="Resonite / NeosVR 連携の設定 - ルール" src="../images/v30/neosvr_2.png" /></p>
+<p><img alt="Resonite 連携の設定 - ルール" src="../images/v30/neosvr_2.png" /></p>
 <p><strong>送信ルール</strong>（表）</p>
 <p>列：使う／一致方式（完全一致／部分一致）／判定対象（母国語／翻訳 1～4）／起動フレーズ／送り先 (Message Address)／送る値／話した人／API タグ</p>
 <p>表の右上の <strong>「行を追加」</strong> で行を増やします。行の右端のボタンは ▲▼＝1 つ上へ／下へ、＋＝この下に足す、×＝この行を消す です。<strong>「保存する」</strong> はいまの中身を CSV へ書き出します（控え用）。<strong>「読み込む」</strong> は CSV から読み込んで、いまの中身と入れ替えます。</p>
@@ -12172,7 +12172,7 @@
 </tr>
 <tr>
 <td style="text-align: left;">送り先 (Message Address)</td>
-<td style="text-align: left;">NeoSVRに送るための送付先です 例）<code>avater.eye.angle.x</code></td>
+<td style="text-align: left;">Resoniteに送るための送付先です 例）<code>avater.eye.angle.x</code></td>
 </tr>
 <tr>
 <td style="text-align: left;">送る値</td>
@@ -12271,7 +12271,7 @@
 <tr>
 <th style="text-align: left;">入力例</th>
 <th style="text-align: left;">検出型</th>
-<th style="text-align: left;">NeosVRでの型</th>
+<th style="text-align: left;">Resoniteでの型</th>
 </tr>
 </thead>
 <tbody>
@@ -12343,19 +12343,19 @@
 <ul>
 <li><strong>ポート確認</strong>: 他のアプリケーションによるポート使用</li>
 <li><strong>ファイアウォール</strong>: Windows ファイアウォールの設定</li>
-<li><strong>NeosVR側</strong>: 接続ツールの正しい設定</li>
+<li><strong>Resonite側</strong>: 接続ツールの正しい設定</li>
 </ul>
 <h4 id="_22">データが送信されない<a class="headerlink" href="#_22" title="Permanent link">&para;</a></h4>
 <ul>
 <li><strong>ルール設定</strong>: CSV ルールの文法確認</li>
-<li><strong>アドレス</strong>: NeosVR 側での正しいアドレス設定</li>
+<li><strong>アドレス</strong>: Resonite 側での正しいアドレス設定</li>
 <li><strong>型変換</strong>: パラメータ型の適合性確認</li>
 </ul>
 <h2 id="_23">使い方<a class="headerlink" href="#_23" title="Permanent link">&para;</a></h2>
 <ol>
-<li>NeosVRを起動します</li>
+<li>Resoniteを起動します</li>
 <li>「接続」ページの「サーバーを起動」をおして通信を開始します</li>
-<li>NeosVR側の接続ツールをつかってつなぎます。</li>
+<li>Resonite側の接続ツールをつかってつなぎます。</li>
 </ol>
 
 

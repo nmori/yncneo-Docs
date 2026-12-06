@@ -4265,7 +4265,7 @@
   <span class="md-ellipsis">
     
   
-    NeosVR 連携
+    Resonite 連携
   
 
     
@@ -11463,10 +11463,16 @@
 <div class="admonition info">
 <p>ゆかコネNEO <strong>v3.0</strong> のドキュメントです。v2.3 をお使いの方は <a href="../../../v2.3/plugin/plugin_teamswebhook/">v2.3 版のこのページ</a> を、違いを知りたい方は <a href="../../../mig/mig_neo_v3.0/">v2.3 から v3.0 への移行</a> をご覧ください。</p>
 </div>
+<div class="admonition warning">
+<p class="admonition-title">以前の受信 Webhook (コネクタ) の URL は使えません</p>
+<p>Microsoft が Teams の Office 365 コネクタを 2026 年 5 月 18〜22 日に止めたため、チャネルの「コネクタ」で作った受信 Webhook の URL (<code>…webhook.office.com/webhookb2/…</code>) にはもう投稿できません。
+下の <a href="#具体的な使い方">具体的な使い方</a> のとおり、Teams の「ワークフロー」で URL を作り直して貼り直してください。古い URL のままだと、プラグインの状態が「エラー」になります。
+(出典: <a href="https://devblogs.microsoft.com/microsoft365dev/retirement-of-office-365-connectors-within-microsoft-teams/">Microsoft 365 Developer Blog</a>)</p>
+</div>
 <div class="admonition info">
 <p class="admonition-title">前提条件</p>
 <ul>
-<li>Webhook URL登録するためには Microsoft アカウントが必要です。</li>
+<li>Teams の「ワークフロー」を作れる Microsoft アカウントが必要です。</li>
 <li>プラグインは v2.0.115から同梱されています</li>
 </ul>
 </div>
@@ -11497,7 +11503,7 @@
 <tbody>
 <tr>
 <td style="text-align: left;">Webhook URL</td>
-<td style="text-align: left;">Teams のチャネルで作った受信 Webhook の URL を貼り付けます。空のままだと何も送りません。入力は伏せ字で表示されます。「表示」を押すと中身を確かめられます（もう一度押すと伏せます）</td>
+<td style="text-align: left;">Teams の「ワークフロー」で、Webhook を受けてチャネルに投稿するワークフローを作り、その URL を貼り付けます。以前の受信 Webhook (コネクタ) の URL は 2026 年 5 月に使えなくなりました。空のままだと何も送りません。入力は伏せ字で表示されます。「表示」を押すと中身を確かめられます（もう一度押すと伏せます）</td>
 </tr>
 </tbody>
 </table>
@@ -11514,33 +11520,26 @@
 <td style="text-align: left;">☑ 多言語で送る</td>
 <td style="text-align: left;">母国語だけでなく、翻訳もまとめて送ります。（既定：OFF）</td>
 </tr>
-<tr>
-<td style="text-align: left;">☑ アダプティブカードで送る</td>
-<td style="text-align: left;">素の文ではなく、表の形に整えて送ります。（既定：OFF）</td>
-</tr>
 </tbody>
 </table>
+<p>字幕はいつもカード形式 (アダプティブカード) で送ります。Teams のワークフローはカード形式しか受け付けないためです (以前の「アダプティブカードで送る」の切り替えは無くなりました)。</p>
 <h2 id="_4">具体的な使い方<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
-<ul>
-<li>まず、Teamsクライアントの書き込みたいｃｈのメニューからコネクタ画面をだします</li>
-</ul>
-<p><img alt="Teams" src="../images/plugin_teamswebhook_p3.png" /></p>
-<ul>
-<li>Incomming Webhookを探して、構成をおします</li>
-</ul>
-<p><img alt="Teams" src="../images/plugin_teamswebhook_p4.png" /></p>
-<ul>
-<li>表示名を決めて設定します</li>
-</ul>
-<p><img alt="Teams" src="../images/plugin_teamswebhook_p5.png" /></p>
-<ul>
-<li>URLが発行されます。このアドレスをゆかコネNEOに設定します。</li>
-</ul>
-<p><img alt="Teams" src="../images/plugin_teamswebhook_p6.png" /></p>
-<ul>
-<li>認識が終わるごとに、転送されます。</li>
-</ul>
-<p><img alt="Teams" src="../images/plugin_teamswebhook_p7.png" /></p>
+<ol>
+<li>Teams で、字幕を流したいチャネルの名前の右の <strong>…</strong> (その他のオプション) → <strong>ワークフロー</strong> を開きます。</li>
+<li>テンプレートから <strong>「Webhook 要求を受信したらチャネルに投稿する」</strong> (英語の画面では <em>Post to a channel when a webhook request is received</em>) を選びます。</li>
+<li>ワークフローの名前を決め、サインインを確かめて <strong>次へ</strong> を押します。</li>
+<li>投稿先のチームとチャネルを選び、<strong>ワークフローを追加</strong> を押します。</li>
+<li>表示された URL をコピーし、このプラグインの設定の <strong>Webhook URL</strong> に貼り付けて <strong>OK</strong> を押します。</li>
+<li>認識が終わるごとに、チャネルへ投稿されます。</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">投稿する人の名前とアイコン</p>
+<p>ワークフローから届いた投稿は、ワークフローを作った人 (または Workflows のボット) の名前で表示されます。名前やアイコンを字幕ごとに変えることはできません。</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">この URL は秘密です</p>
+<p>URL を知っている人は誰でもそのチャネルへ投稿できます。配信の画面に映したり、人に渡したりしないでください。</p>
+</div>
 
 
 
