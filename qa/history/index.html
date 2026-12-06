@@ -753,6 +753,28 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#v3222" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.22
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v3221" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.21
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#v3220" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -18648,6 +18670,28 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#v3222" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.22
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v3221" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.21
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#v3220" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -25958,6 +26002,47 @@
 
 
 <h1 id="_1">更新履歴<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="v3222">v3.2.22<a class="headerlink" href="#v3222" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>・辞書）「辞書を育てる」を追加（既定はオフ）
+　- 直した文・読み・AI・言い直しから、聞き間違いの直し方を覚えます
+　- 覚えた組は自分の辞書の表とは別に置き、「自動学習」で確認できます
+　- ライブ設定の「さっきの文を直す」から直せます
+・音声認識）辞書の「正しい言葉」を認識にも教えるように
+　- オフライン認識（Haas・ReazonSpeech・Whisper・Nemotron）と簡易入力で、その言葉が出やすくなります
+・ルビ）話した音で読みを選ぶ（試験）
+　- 「明日（あした／あす）」のように読みが分かれる語で、実際に話した読みをルビと読み上げに使います
+　- 簡易入力（日本語）：音のモデルがあれば常に使います
+　- オフライン認識：「ルビを音で選ぶ（試験）」をオンにしたとき（既定はオフ）
+・簡易入力）モデルが無ければ、その場で確認して取り、取れたらすぐ始めるように
+　- オフライン認識の窓を開かなくてよくなりました
+　- 進み具合は簡易入力の欄・いまの状態・わかばモードに出ます
+・簡易入力）話し始めの言葉が欠けることがある件の修正
+・Discord 連携）話者ごとの文字起こしに、対話向けの Haas-ja・Parakeet-ja を追加
+・字幕テンプレート）「ゲームパーティ」を追加
+　- Discord の通話の顔ぶれを、待っている間も顔と名前で表示
+　- 話している人が光って跳ねます
+　- 字幕は横・下・吹き出しから選べます
+・表示効果）効果を 58 種類追加（かわいい・属性アクション・スタイル・気持ち・エモい）
+　- 編集欄の上の見本で、その場で試せるように
+　- 「湯気」を霧が立ちのぼる形に
+・ホーム「いまの状態」を整理
+　- 字幕の表示先・送り先の行と下の帯を外した
+　- 読み上げの声と「本文を読み上げる」の入切をホームに
+　- 効果（ルビ・文字効果）を入切ボタンに
+　- 「補正」の行を追加（辞書・正規表現の入切と設定）
+・内部のエラーが多く記録される件の修正（オフライン翻訳の終了時・わんコメ未起動時・棒読みちゃん連携など）
+</code></pre></div>
+<h2 id="v3221">v3.2.21<a class="headerlink" href="#v3221" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>・「声でコマンド」プラグインを追加
+　- 話した言葉が「〜で始まる・〜で終わる・〜を含む・正規表現」に当てはまったら、設定を変えます
+　- 母国語・翻訳 1〜4 の言語、プラグインの使う／一時停止、ミュートの切り替え
+　- 字幕・読み上げ・OBS のシーン切替・コメント欄への送信もできます
+・オフライン認識）speech.cpp のモデルを追加（CPU で動きます）
+　- Parakeet-ja 対話向け（DeNA）
+　- Nemotron 3.5 Streaming 対話向け（日本語／28 言語）
+・簡易入力）日本語のモデルを選べるように
+　- Haas／Haas 対話向け／Parakeet-ja 対話向け
+</code></pre></div>
 <h2 id="v3220">v3.2.20<a class="headerlink" href="#v3220" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>・字幕）翻訳に時間がかかったとき、訳文の表示時間が短くなる件の修正
 　- 翻訳サービスが失敗してオフライン翻訳に切り替わったときなど
