@@ -405,6 +405,8 @@
       
         
       
+        
+      
     
     
     
@@ -500,6 +502,34 @@
     
   
     できること
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../safety/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    無料・オフライン・送り先
   
 
     
@@ -5027,6 +5057,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#v3230-mcp-v20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.30 で変わったこと（MCP サーバー v2.0）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5807,6 +5848,8 @@
       
         
       
+        
+      
     
     
     
@@ -5865,6 +5908,34 @@
     
   
     検索インデックス
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ai_docs/AGENTS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MCP で使う (英語)
   
 
     
@@ -11486,6 +11557,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#v3230-mcp-v20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.30 で変わったこと（MCP サーバー v2.0）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -11635,6 +11717,51 @@
 </ul>
 </div>
 <p>接続のしかた・クライアントごとの設定例・接続キーの詳しい扱いは、<a href="../../tech/tech_api_neo/#mcp">AIアシスタント（MCP）からゆかコネを操作する</a> にまとめています。</p>
+<h2 id="v3230-mcp-v20">v3.2.30 で変わったこと（MCP サーバー v2.0）<a class="headerlink" href="#v3230-mcp-v20" title="Permanent link">&para;</a></h2>
+<p>AI エージェントが「自分で作るより ゆかコネNEO を使うほうが早い」と判断できるように、道具と説明を整理しました。</p>
+<ul>
+<li><strong>最初から出す道具を「読むだけ」に絞りました。</strong> 状態・いまの状況（<code>ync_get_context</code>）・プラグインの一覧と状態・言語の判定・承認待ちの結果です。
+  前の版の既定のままだった方は新しい既定へ移り、自分で選んでいた方はその選択を保ったまま、読むだけの道具が足されます</li>
+<li><strong>聞く道具</strong>（認識した発話を AI が順に受け取る・いま配信に出ている字幕を見る）を足しました。<strong>既定では切ってあります。</strong> 入れたときだけ、発話をメモリーに溜めます（保存はしません）</li>
+<li>承認に時間がかかったときは、AI へ受付番号を返し、結果を後から受け取れるようにしました（承認の窓は今までどおり 60 秒で閉じます）</li>
+<li>ゆかコネNEO 本体の操作を AI から呼べるようにしました。<strong>状態を変えるものはすべて、ゆかコネNEO の画面で許可を求めます。</strong></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">操作</th>
+<th style="text-align: left;">内容</th>
+<th style="text-align: left;">許可</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">言語の切り替え</td>
+<td style="text-align: left;">話す言語・翻訳先の言語と翻訳エンジン。利用条件への同意が要るエンジンは、先に画面で同意してあるときだけ</td>
+<td style="text-align: left;">要る</td>
+</tr>
+<tr>
+<td style="text-align: left;">字幕の見た目</td>
+<td style="text-align: left;">テンプレートの切り替え・字幕プリセットを当てる・見た目の項目（色・文字の大きさ・表示時間など）を変える</td>
+<td style="text-align: left;">要る</td>
+</tr>
+<tr>
+<td style="text-align: left;">ファイルの文字起こし</td>
+<td style="text-align: left;">この PC の音声・動画ファイルを、オフライン音声認識で文字にします（外へは送りません）。許可の窓に、読むファイルのパスが出ます</td>
+<td style="text-align: left;">要る</td>
+</tr>
+<tr>
+<td style="text-align: left;">読む</td>
+<td style="text-align: left;">いまの状況・言語の一覧・テンプレートやプリセットの一覧・見た目の設定</td>
+<td style="text-align: left;">要らない</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition info">
+<p class="admonition-title">AI に読ませないもの</p>
+<p>API キー・接続キー・パス・ポートなどの設定は、AI からは読めず、変えられません。見た目の設定として渡すのは、字幕プリセットが持つ項目だけです。</p>
+</div>
+<p>AI エージェント向けの説明（英語）は <a href="../../ai_docs/AGENTS/">YNC Neo for AI agents</a> にあります。</p>
 <h2 id="_2">有効化<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
 <p>上のタブ <strong>プラグイン</strong> → <strong>プラグインを追加</strong> で、ジャンル <strong>「API・ツール拡張」</strong> の <strong>MCP サーバー</strong> を選んで <strong>追加する</strong> を押してください（一覧の <strong>使う</strong> が ON になります）。手順は <a href="../enabled/">プラグインの有効化</a> をご覧ください。</p>
 <p>「使う」にすると待ち受けを始めます。切ると待ち受けを止めます。</p>

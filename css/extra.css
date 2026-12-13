@@ -310,3 +310,16 @@ body header.md-header nav.md-header__inner.md-grid a.md-header__button.md-logo i
   background-color: rgba(33, 150, 243, 0.1);
   border-color: #2196f3;
 }
+
+/* トップページのコンセプト動画 */
+.concept-video {
+  margin: 1.5em 0 2em;
+}
+.concept-video video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+  background: #000;
+}
