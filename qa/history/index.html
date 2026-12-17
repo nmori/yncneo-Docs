@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -57,7 +57,7 @@
     
       <link rel="stylesheet" href="../../css/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
   
@@ -66,7 +66,7 @@
   
   
 
-<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-8VEJJC6B3D"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-8VEJJC6B3D",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-8VEJJC6B3D",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-8VEJJC6B3D"),document.addEventListener("DOMContentLoaded",function(){document.forms.search&&document.forms.search.query.addEventListener("blur",function(){this.value&&e("event","search",{search_term:this.value})});document$.subscribe(function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)}),t.hidden=!1}),location$.subscribe(function(t){e("config","G-8VEJJC6B3D",{page_path:t.pathname})})});var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-8VEJJC6B3D",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
   
     <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
   
@@ -781,6 +781,17 @@
       目次
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#v3232" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.32
+      
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#v3231" class="md-nav__link">
@@ -18829,6 +18840,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#v3232" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.32
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#v3231" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -26260,6 +26282,30 @@
 
 
 <h1 id="_1">更新履歴<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="v3232">v3.2.32<a class="headerlink" href="#v3232" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>・読み上げ）読み上げに合わせて、アバターの口を動かせるように（リップシンク）
+　- VMC Protocol・VRChat OSC に送れます（パーフェクトシンク／VRM0／VRM1／VRChat）
+　- 強さ・なめらかさ・ずらしを調整でき、「確かめる」ボタンで試せます
+　- VRChat は、VRChat OSC プラグインが見つけた送り先を自動で使います
+・読み上げ）Irodori-TTS v5 の速い版（IrodoriTTS-V5-Fast）を追加
+　- IrodoriTTS-V5 が「試聴のみ」になっていて書き出せなかった件の修正
+　- 口の大きさの上限を 3 から 6 に（パーフェクトシンクで口が小さかったため）
+・翻訳）翻訳サービスが止まったときの休みを短く（最長 20 秒）
+　- DeepL などで 1 日の上限・残高切れになったときは、そのエンジンへ 5 分送りません
+・字幕）確定が来ないまま残る字幕を、次の発話や切断のあと 3 秒で消すように
+・オフライン認識）AVX2 の無い古い CPU で落ちる件の修正
+　- CPU に合う speech.cpp を自動で選びます
+　- 始めたところで落ちたモデルは、次の起動では自動で始めません
+　- Whisper の準備の処理を速く
+・モデルのダウンロードを聞く画面が後ろに隠れ、固まったように見える件の修正
+・安定性の改善
+　- 起動に失敗したあと、次から起動しなくなることがある件の修正
+　- 準備中に止まった・落ちたプラグインは、次の起動で外すか聞くように
+　- UD トークの退室で画面が止まる件、起動直後に画面が止まる件などの修正
+　- Discord 連携・オフライン認識が途中で終わる件の修正（途中で終わったときは知らせます）
+　- 設定ファイルが壊れたときは、既定値に戻すように
+　- 長く使ったときのメモリの使い方を記録するように（簡易入力で、モデルを二重に持つ件の修正）
+</code></pre></div>
 <h2 id="v3231">v3.2.31<a class="headerlink" href="#v3231" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>・動作が速くなるように調整
 ・ホーム）「運用」のタブを追加
