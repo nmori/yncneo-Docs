@@ -783,6 +783,28 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#v3235" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.35
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v3234" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.34
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#v3233" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -18851,6 +18873,28 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#v3235" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.35
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v3234" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v3.2.34
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#v3233" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -26304,6 +26348,43 @@
 
 
 <h1 id="_1">更新履歴<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="v3235">v3.2.35<a class="headerlink" href="#v3235" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>・AI 連携）「この PC の AI」を追加
+　- 同梱の AI（Gemma 4 E2B。オフライン翻訳と同じモデル）で、ネットに送らずに答えます
+　- モデルのダウンロードは、ボタンを押したときだけ。しばらく使わなければ止まります
+　- 「GPU で速くする」を入れると、外付けの GPU で速く動きます（使えないときは CPU で動き、理由を表示します）
+　- 「プラグインで使うAIの種類」の既定を「この PC の AI」に（設定済みの人はそのまま）
+・AI 連携）Ollama・LM Studio を選べるように
+　- この PC のサーバーを探して、モデルを選べます
+・AI 連携）品質の足りない軽いモデル（LFM2-1.2B）を使わないように
+　- 口調チェンジャー・AI アシスタント・辞書の学習は Gemma 4 E2B を使います
+　- 口調チェンジャーの待ち上限の既定を 1 秒から 2 秒に
+・配信のダイジェスト（Twitch・OBS 5・OBS ファイル・Streamlabs/N Air）
+　- 聞き違いの多い字幕から、無い話を作らないように
+　- 新しい字幕が少ない回は作りません
+　- ページの先頭に、要約に使う AI の選び場所を表示
+・字幕テンプレート）コンベア（横・縦）で、後ろの字幕がつかえて大きく遅れる件の修正
+・字幕テンプレート）横のコンベアで、ルビのある字幕の表示を修正
+　- 1 行で流れるはずの字幕が 2 行に折れる件
+　- ルビの有り無しで本文の高さがずれる件
+　- 前の字幕とくっついて重なって見える件
+・字幕テンプレート）ボイスチャット HUD に「1話者につき1行のみ」を追加
+　- 「消して追加」は前の行を消して、新しい行をいちばん下に足します
+　- 「差し替え」は前の行の場所で中身だけを入れ替えます（最後に話した人の輪が光ります）
+　- 確定した文は、表示保持時間が過ぎるまで読めるように残します
+・字幕テンプレート）ボイスチャット HUD で、翻訳が届いても行の位置が動かないように
+・Twitch 連携）ID の欄の名前を分かりやすく
+　- 「Twitch の書き込み用 ID（Bot アカウントなど）」と「書き込みに行く配信の ID」に
+・プラグインの帯）頭の字が同じボタンに、見分けの 1 字を右下に添えるように
+　- 「わんコメ連携」と「わんコメテンプレート」などが見分けられます
+</code></pre></div>
+<h2 id="v3234">v3.2.34<a class="headerlink" href="#v3234" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>・簡易入力）日本語のモデルに「chibi-asr」を追加
+　- 約 30MB と軽いモデルです
+・字幕デザイン）はじめての設定から開くと、「字幕のタイミング」が見つからなくなる件の修正
+・字幕テンプレート）縦のコンベアで、字幕が画面の下へ戻ることがある件の修正
+・英語のまま出ていた画面の文（プランの表示・動作チェックの見出し・プラグインの追加）を訳すように
+</code></pre></div>
 <h2 id="v3233">v3.2.33<a class="headerlink" href="#v3233" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>・色の選択）スポイト「画面から取る」を追加
 　- ほかのアプリの窓の色も、クリックで取れます
