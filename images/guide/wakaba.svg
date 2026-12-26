@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-labelledby="t d" font-family="Yu Gothic UI, Meiryo, Hiragino Sans, Noto Sans JP, sans-serif">
+<title id="t">わかばモードの見取り図</title><desc id="d">話す言語とマイク、字幕、テンプレートとOBSへドラッグ、翻訳、道具の並び</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1976d2"/></marker></defs>
+<rect x="1" y="1" width="998" height="558" rx="16" fill="#ffffff" stroke="#d5dde5" stroke-width="2"/>
+<rect x="200" y="20" width="480" height="520" rx="12" fill="#2f3338" stroke="#2f3338" stroke-width="2" />
+<text x="222" y="54" font-size="18" fill="#fff" text-anchor="start" font-weight="700">🔰 わかばモード</text>
+<rect x="552" y="32" width="112" height="32" rx="6" fill="#2f3338" stroke="#64b5f6" stroke-width="2" />
+<text x="608" y="53" font-size="14" fill="#90caf9" text-anchor="middle">いつもの画面へ</text>
+<rect x="216" y="78" width="448" height="92" rx="8" fill="#3b4046" stroke="#4b5158" stroke-width="2" />
+<rect x="230" y="90" width="110" height="38" rx="6" fill="#2f3338" stroke="#64b5f6" stroke-width="1.5" />
+<text x="285.0" y="114" font-size="16" fill="#fff" text-anchor="middle">日本語</text>
+<rect x="350" y="90" width="180" height="38" rx="6" fill="#2f3338" stroke="#64b5f6" stroke-width="1.5" />
+<text x="440.0" y="114" font-size="16" fill="#fff" text-anchor="middle">マイク</text>
+<rect x="540" y="90" width="110" height="38" rx="6" fill="#2f3338" stroke="#64b5f6" stroke-width="1.5" />
+<text x="595.0" y="114" font-size="16" fill="#fff" text-anchor="middle">ミュート</text>
+<rect x="230" y="142" width="420" height="10" rx="5" fill="#22262a" stroke="#22262a" stroke-width="2" />
+<rect x="230" y="142" width="190" height="10" rx="5" fill="#66bb6a" stroke="#66bb6a" stroke-width="2" />
+<rect x="216" y="182" width="448" height="96" rx="8" fill="#3b4046" stroke="#4b5158" stroke-width="2" />
+<text x="440" y="222" font-size="20" fill="#fff" text-anchor="middle">来てくれてありがとう！</text>
+<text x="440" y="254" font-size="18" fill="#ffe082" text-anchor="middle">Thank you for coming!</text>
+<rect x="216" y="290" width="448" height="64" rx="8" fill="#3b4046" stroke="#4b5158" stroke-width="2" />
+<rect x="230" y="303" width="270" height="38" rx="6" fill="#2f3338" stroke="#64b5f6" stroke-width="1.5" />
+<text x="365.0" y="327" font-size="16" fill="#fff" text-anchor="middle">テンプレート（字幕の見た目）</text>
+<rect x="512" y="303" width="138" height="38" rx="6" fill="#1976d2" stroke="#64b5f6" stroke-width="1.5" />
+<text x="581.0" y="327" font-size="16" fill="#fff" text-anchor="middle">OBS へドラッグ</text>
+<rect x="216" y="366" width="448" height="92" rx="8" fill="#3b4046" stroke="#4b5158" stroke-width="2" />
+<rect x="230" y="374" width="420" height="38" rx="6" fill="#2f3338" stroke="#64b5f6" stroke-width="1.5" />
+<text x="440.0" y="398" font-size="16" fill="#fff" text-anchor="middle">翻訳エンジン</text>
+<rect x="230" y="416" width="204" height="38" rx="6" fill="#2f3338" stroke="#64b5f6" stroke-width="1.5" />
+<text x="332.0" y="440" font-size="16" fill="#fff" text-anchor="middle">翻訳 1　英語</text>
+<rect x="446" y="416" width="204" height="38" rx="6" fill="#2f3338" stroke="#64b5f6" stroke-width="1.5" />
+<text x="548.0" y="440" font-size="16" fill="#fff" text-anchor="middle">翻訳 2　使わない</text>
+<rect x="216" y="470" width="448" height="56" rx="8" fill="#3b4046" stroke="#4b5158" stroke-width="2" />
+<rect x="226" y="479" width="102" height="38" rx="6" fill="#2f3338" stroke="#64b5f6" stroke-width="1.5" />
+<text x="277.0" y="503" font-size="16" fill="#fff" text-anchor="middle">支援</text>
+<rect x="334" y="479" width="102" height="38" rx="6" fill="#2f3338" stroke="#64b5f6" stroke-width="1.5" />
+<text x="385.0" y="503" font-size="16" fill="#fff" text-anchor="middle">辞書</text>
+<rect x="442" y="479" width="102" height="38" rx="6" fill="#2f3338" stroke="#64b5f6" stroke-width="1.5" />
+<text x="493.0" y="503" font-size="16" fill="#fff" text-anchor="middle">読み上げ</text>
+<rect x="550" y="479" width="102" height="38" rx="6" fill="#2f3338" stroke="#64b5f6" stroke-width="1.5" />
+<text x="601.0" y="503" font-size="16" fill="#fff" text-anchor="middle">効果</text>
+<circle cx="180" cy="118" r="15" fill="#1976d2"/>
+<text x="180" y="124" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="154" y="118" font-size="18" fill="#1f2d3d" text-anchor="end" font-weight="700">話す言語と</text>
+<text x="154" y="142" font-size="16" fill="#5b6b7b" text-anchor="end">マイクを選ぶ</text>
+<circle cx="180" cy="228" r="15" fill="#1976d2"/>
+<text x="180" y="234" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="154" y="228" font-size="18" fill="#1f2d3d" text-anchor="end" font-weight="700">話してみる</text>
+<text x="154" y="252" font-size="16" fill="#5b6b7b" text-anchor="end">字幕が出る場所</text>
+<circle cx="700" cy="322" r="15" fill="#1976d2"/>
+<text x="700" y="328" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="726" y="322" font-size="18" fill="#1f2d3d" text-anchor="start" font-weight="700">青いボタンをつかんで、</text>
+<text x="726" y="346" font-size="16" fill="#5b6b7b" text-anchor="start">OBS の画面で放す</text>
+<circle cx="700" cy="412" r="15" fill="#1976d2"/>
+<text x="700" y="418" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text x="726" y="412" font-size="18" fill="#1f2d3d" text-anchor="start" font-weight="700">訳す言語を選ぶ</text>
+<text x="726" y="436" font-size="16" fill="#5b6b7b" text-anchor="start">4 つまで。使わなくても OK</text>
+<circle cx="700" cy="48" r="15" fill="#1976d2"/>
+<text x="700" y="54" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<text x="726" y="48" font-size="18" fill="#1f2d3d" text-anchor="start" font-weight="700">慣れたら、ここ</text>
+<text x="726" y="72" font-size="16" fill="#5b6b7b" text-anchor="start">前の設定に戻ります</text>
+</svg>

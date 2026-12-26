@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" width="1000" height="390" role="img" aria-labelledby="t d" font-family="Yu Gothic UI, Meiryo, Hiragino Sans, Noto Sans JP, sans-serif">
+<title id="t">こんなふうに使えます</title><desc id="d">配信、VRChat、Discord、会議や動画の記録の完成イメージ</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1976d2"/></marker></defs>
+<rect x="1" y="1" width="998" height="388" rx="16" fill="#ffffff" stroke="#d5dde5" stroke-width="2"/>
+<rect x="20" y="20" width="231" height="350" rx="12" fill="#f7fafc" stroke="#cfd8dc" stroke-width="2" />
+<text x="135" y="52" font-size="20" fill="#1976d2" text-anchor="middle" font-weight="700">配信</text>
+<rect x="34" y="68" width="203" height="190" rx="8" fill="#263238" stroke="#90a4ae" stroke-width="2" />
+<text x="135" y="302" font-size="16" fill="#1f2d3d" text-anchor="middle">初見の海外リスナーも</text>
+<text x="135" y="328" font-size="17" fill="#1f2d3d" text-anchor="middle" font-weight="700">その場で笑える</text>
+<rect x="263" y="20" width="231" height="350" rx="12" fill="#f7fafc" stroke="#cfd8dc" stroke-width="2" />
+<text x="378" y="52" font-size="20" fill="#1976d2" text-anchor="middle" font-weight="700">VRChat</text>
+<rect x="277" y="68" width="203" height="190" rx="8" fill="#263238" stroke="#90a4ae" stroke-width="2" />
+<text x="378" y="302" font-size="16" fill="#1f2d3d" text-anchor="middle">声が届きにくい場でも</text>
+<text x="378" y="328" font-size="17" fill="#1f2d3d" text-anchor="middle" font-weight="700">会話の輪に入れる</text>
+<rect x="506" y="20" width="231" height="350" rx="12" fill="#f7fafc" stroke="#cfd8dc" stroke-width="2" />
+<text x="621" y="52" font-size="20" fill="#1976d2" text-anchor="middle" font-weight="700">Discord</text>
+<rect x="520" y="68" width="203" height="190" rx="8" fill="#263238" stroke="#90a4ae" stroke-width="2" />
+<text x="621" y="302" font-size="16" fill="#1f2d3d" text-anchor="middle">チームの会話を、</text>
+<text x="621" y="328" font-size="17" fill="#1f2d3d" text-anchor="middle" font-weight="700">文字でも追える</text>
+<rect x="749" y="20" width="231" height="350" rx="12" fill="#f7fafc" stroke="#cfd8dc" stroke-width="2" />
+<text x="864" y="52" font-size="20" fill="#1976d2" text-anchor="middle" font-weight="700">会議・動画の記録</text>
+<rect x="763" y="68" width="203" height="190" rx="8" fill="#fff" stroke="#90a4ae" stroke-width="2" />
+<text x="864" y="302" font-size="16" fill="#1f2d3d" text-anchor="middle">聞きのがしても、</text>
+<text x="864" y="328" font-size="17" fill="#1f2d3d" text-anchor="middle" font-weight="700">あとから読み返せる</text>
+<g transform="translate(135 160) scale(1.4)" fill="#90a4ae"><circle cx="0" cy="-20" r="16"/><path d="M-30 28c0-22 13-32 30-32s30 10 30 32z"/></g>
+<rect x="42" y="204" width="187" height="44" rx="5" fill="#000" stroke="#000" stroke-width="0" opacity=".78"/>
+<text x="135.5" y="222" font-size="16" fill="#fff" text-anchor="middle">ここ、難しいんだよね</text>
+<text x="135.5" y="240" font-size="16" fill="#ffe082" text-anchor="middle">This part is tough.</text>
+<g transform="translate(378 205) scale(1.25)" fill="#80cbc4"><circle cx="0" cy="-20" r="16"/><path d="M-30 28c0-22 13-32 30-32s30 10 30 32z"/></g>
+<rect x="288" y="88" width="180" height="54" rx="12" fill="#eceff1" stroke="#eceff1" stroke-width="2" />
+<text x="378" y="111" font-size="17" fill="#1f2d3d" text-anchor="middle">はじめまして！</text>
+<text x="378" y="130" font-size="17" fill="#1976d2" text-anchor="middle">Nice to meet you!</text>
+<path d="M370 141l8 12l8 -12z" fill="#eceff1"/>
+<circle cx="544" cy="100" r="15" fill="#7986cb"/>
+<text x="568" y="94" font-size="14" fill="#b0bec5" text-anchor="start">あなた</text>
+<text x="568" y="114" font-size="18" fill="#fff" text-anchor="start">右から来てる！</text>
+<text x="568" y="134" font-size="17" fill="#ffe082" text-anchor="start">On the right!</text>
+<circle cx="544" cy="176" r="15" fill="#81c784"/>
+<text x="568" y="170" font-size="14" fill="#b0bec5" text-anchor="start">友だち</text>
+<text x="568" y="190" font-size="18" fill="#fff" text-anchor="start">まかせて</text>
+<text x="568" y="210" font-size="17" fill="#ffe082" text-anchor="start">Got it</text>
+<text x="776" y="103" font-size="17" fill="#1f2d3d" text-anchor="start">10:02  では始めます</text>
+<text x="776" y="134" font-size="17" fill="#1f2d3d" text-anchor="start">10:03  前回の続きから</text>
+<text x="776" y="165" font-size="17" fill="#1f2d3d" text-anchor="start">10:05  期限は金曜に</text>
+<text x="776" y="196" font-size="17" fill="#1f2d3d" text-anchor="start">10:06  了解です</text>
+<text x="776" y="227" font-size="17" fill="#1f2d3d" text-anchor="start">10:08  次の話題へ</text>
+</svg>

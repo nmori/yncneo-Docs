@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-labelledby="t d" font-family="Yu Gothic UI, Meiryo, Hiragino Sans, Noto Sans JP, sans-serif">
+<title id="t">字幕が出ないときの分かれ道</title><desc id="d">字幕ログに文字が出るか、OBSに出るか、訳が出るかの順に確かめます</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1976d2"/></marker></defs>
+<rect x="1" y="1" width="998" height="638" rx="16" fill="#ffffff" stroke="#d5dde5" stroke-width="2"/>
+<rect x="240" y="24" width="400" height="56" rx="28" fill="#1976d2" stroke="#1976d2" stroke-width="2" />
+<text x="440" y="60" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">マイクに向かって「こんにちは」</text>
+<path d="M440 82L440 122" stroke="#1976d2" stroke-width="3.5" fill="none" marker-end="url(#a)"/>
+<rect x="200" y="126" width="480" height="104" rx="12" fill="#e3f2fd" stroke="#1976d2" stroke-width="2" />
+<text x="240" y="188" font-size="28" fill="#1976d2" text-anchor="middle" font-weight="700">Q1</text>
+<text x="465" y="170" font-size="20" fill="#1f2d3d" text-anchor="middle">「いまの状態」の字幕ログに</text>
+<text x="465" y="202" font-size="24" fill="#1f2d3d" text-anchor="middle" font-weight="700">文字が出た？</text>
+<path d="M682 178L732 178" stroke="#1976d2" stroke-width="3.5" fill="none" marker-end="url(#a)"/>
+<text x="706" y="164" font-size="16" fill="#c62828" text-anchor="middle" font-weight="700">いいえ</text>
+<rect x="736" y="126" width="246" height="104" rx="12" fill="#ffebee" stroke="#c62828" stroke-width="2" />
+<text x="859" y="158" font-size="19" fill="#c62828" text-anchor="middle" font-weight="700">A 声が届いていない</text>
+<text x="859" y="188" font-size="18" fill="#1f2d3d" text-anchor="middle">マイク・ミュート・</text>
+<text x="859" y="212" font-size="18" fill="#1f2d3d" text-anchor="middle">ブラウザの許可を見る</text>
+<path d="M440 232L440 278" stroke="#1976d2" stroke-width="3.5" fill="none" marker-end="url(#a)"/>
+<text x="478" y="262" font-size="18" fill="#2e7d32" text-anchor="middle" font-weight="700">はい</text>
+<rect x="200" y="282" width="480" height="104" rx="12" fill="#e3f2fd" stroke="#1976d2" stroke-width="2" />
+<text x="240" y="344" font-size="28" fill="#1976d2" text-anchor="middle" font-weight="700">Q2</text>
+<text x="465" y="326" font-size="20" fill="#1f2d3d" text-anchor="middle">OBS の画面に</text>
+<text x="465" y="358" font-size="24" fill="#1f2d3d" text-anchor="middle" font-weight="700">字幕が出た？</text>
+<path d="M682 334L732 334" stroke="#1976d2" stroke-width="3.5" fill="none" marker-end="url(#a)"/>
+<text x="706" y="320" font-size="16" fill="#c62828" text-anchor="middle" font-weight="700">いいえ</text>
+<rect x="736" y="282" width="246" height="104" rx="12" fill="#ffebee" stroke="#c62828" stroke-width="2" />
+<text x="859" y="314" font-size="19" fill="#c62828" text-anchor="middle" font-weight="700">B OBS に届いていない</text>
+<text x="859" y="344" font-size="18" fill="#1f2d3d" text-anchor="middle">「OBS へドラッグ」を</text>
+<text x="859" y="368" font-size="18" fill="#1f2d3d" text-anchor="middle">やり直す</text>
+<path d="M440 388L440 434" stroke="#1976d2" stroke-width="3.5" fill="none" marker-end="url(#a)"/>
+<text x="478" y="418" font-size="18" fill="#2e7d32" text-anchor="middle" font-weight="700">はい</text>
+<rect x="200" y="438" width="480" height="104" rx="12" fill="#e3f2fd" stroke="#1976d2" stroke-width="2" />
+<text x="240" y="500" font-size="28" fill="#1976d2" text-anchor="middle" font-weight="700">Q3</text>
+<text x="465" y="482" font-size="20" fill="#1f2d3d" text-anchor="middle">訳も</text>
+<text x="465" y="514" font-size="24" fill="#1f2d3d" text-anchor="middle" font-weight="700">出た？</text>
+<path d="M682 490L732 490" stroke="#1976d2" stroke-width="3.5" fill="none" marker-end="url(#a)"/>
+<text x="706" y="476" font-size="16" fill="#c62828" text-anchor="middle" font-weight="700">いいえ</text>
+<rect x="736" y="438" width="246" height="104" rx="12" fill="#ffebee" stroke="#c62828" stroke-width="2" />
+<text x="859" y="470" font-size="19" fill="#c62828" text-anchor="middle" font-weight="700">C 翻訳だけ止まっている</text>
+<text x="859" y="500" font-size="18" fill="#1f2d3d" text-anchor="middle">訳す言語と</text>
+<text x="859" y="524" font-size="18" fill="#1f2d3d" text-anchor="middle">エンジンを見る</text>
+<path d="M440 544L440 578" stroke="#1976d2" stroke-width="3.5" fill="none" marker-end="url(#a)"/>
+<text x="478" y="574" font-size="18" fill="#2e7d32" text-anchor="middle" font-weight="700">はい</text>
+<rect x="270" y="582" width="340" height="42" rx="21" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2" />
+<text x="440" y="610" font-size="20" fill="#2e7d32" text-anchor="middle" font-weight="700">ぜんぶ出たら、準備 OK！</text>
+<rect x="16" y="126" width="168" height="230" rx="12" fill="#fff3e0" stroke="#b45309" stroke-width="2" />
+<text x="100" y="160" font-size="20" fill="#b45309" text-anchor="middle" font-weight="700">その前に</text>
+<text x="100" y="200" font-size="18" fill="#1f2d3d" text-anchor="middle">ミュートに</text>
+<text x="100" y="228" font-size="18" fill="#1f2d3d" text-anchor="middle">なっていない？</text>
+<text x="100" y="256" font-size="18" fill="#1f2d3d" text-anchor="middle"></text>
+<text x="100" y="284" font-size="18" fill="#1f2d3d" text-anchor="middle">聞き取りの画面は</text>
+<text x="100" y="312" font-size="18" fill="#1f2d3d" text-anchor="middle">開いてる？</text>
+</svg>
