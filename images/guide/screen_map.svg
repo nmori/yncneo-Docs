@@ -14,8 +14,7 @@
 <text x="135" y="188" font-size="16" fill="#5b6b7b" text-anchor="middle">はじめる</text>
 <path d="M34 200H237" stroke="#1976d2" opacity=".35"/>
 <text x="135" y="230" font-size="19" fill="#1f2d3d" text-anchor="middle">ようこそ</text>
-<text x="135" y="260" font-size="19" fill="#1f2d3d" text-anchor="middle">マイプロフィール</text>
-<text x="135" y="290" font-size="19" fill="#1f2d3d" text-anchor="middle">はじめての設定</text>
+<text x="135" y="260" font-size="19" fill="#1f2d3d" text-anchor="middle">はじめての設定</text>
 <rect x="263" y="130" width="231" height="184" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2" />
 <text x="378" y="164" font-size="22" fill="#2e7d32" text-anchor="middle" font-weight="700">運用</text>
 <text x="378" y="188" font-size="16" fill="#5b6b7b" text-anchor="middle">配信中に使う</text>

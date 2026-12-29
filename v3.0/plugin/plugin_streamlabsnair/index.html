@@ -1180,7 +1180,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../cs/obs.md" class="md-nav__link">
+      <a href="../../cs/obs/" class="md-nav__link">
         
   
   
@@ -1639,7 +1639,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../cs/onecomme.md" class="md-nav__link">
+      <a href="../../cs/onecomme/" class="md-nav__link">
         
   
   
@@ -1881,7 +1881,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../cs/discord.md" class="md-nav__link">
+      <a href="../../cs/discord/" class="md-nav__link">
         
   
   
@@ -2143,7 +2143,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../cs/vrchat.md" class="md-nav__link">
+      <a href="../../cs/vrchat/" class="md-nav__link">
         
   
   
@@ -3102,10 +3102,6 @@
       
         
       
-        
-      
-        
-      
     
     
     
@@ -3212,34 +3208,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../plugin_nomlish/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    ノムリッシュ変換
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../plugin_ConvertString/" class="md-nav__link">
         
   
@@ -3304,34 +3272,6 @@
     
   
     ルビ付与
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../plugin_viewcompat/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    ゆかコネ互換
   
 
     
@@ -3445,6 +3385,8 @@
   
     
     
+      
+        
       
         
       
@@ -3576,6 +3518,34 @@
     
   
     フォト読み込み
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../plugin_aiimage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI画像
   
 
     
@@ -4026,6 +3996,8 @@
       
         
       
+        
+      
     
     
     
@@ -4196,6 +4168,34 @@
     
   
     VTubeStudio連携
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../plugin_osctext/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OSC字幕送信
   
 
     
@@ -7220,7 +7220,7 @@
 <ul>
 <li><strong>Streamlabs Desktop</strong> または <strong>N Air</strong> を、ゆかコネNEO と<strong>同じ PC</strong> で起動しておきます</li>
 <li>相手のアプリの設定は変えなくても接続できます（同じ PC からなら認証も要りません）</li>
-<li>見出し・要約を使うときは、ゆかコネNEO 本体で ChatGPT が使える設定にしておきます</li>
+<li>見出し・要約を使うときは、ゆかコネNEO 本体の「プラグインで使うAIの種類」で AI を選んでおきます</li>
 </ul>
 </div>
 <h2 id="_1">このプラグインで出来ること<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
@@ -7412,7 +7412,7 @@
 <li>対応表の作り方（Excel・メモ帳）は <a href="../plugin_OBS5/">OBS 連携 WSv5 の対応表の作り方</a> と同じです</li>
 </ul>
 <h3 id="_9">見出し・要約<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h3>
-<p>トークの内容をまとめて、ソースへ流します。<strong>ゆかコネNEO 本体で ChatGPT が使える設定になっているときだけ動きます。</strong></p>
+<p>トークの内容をまとめて、ソースへ流します。本体の <strong>設定</strong> → <strong>モデルとAPIキー</strong> の「プラグインで使うAIの種類」で選んだ AI を使います。</p>
 <table>
 <thead>
 <tr>
@@ -7430,14 +7430,6 @@
 <td style="text-align: left;">要約を送るソースです</td>
 </tr>
 <tr>
-<td style="text-align: left;">要約に使う行数</td>
-<td style="text-align: left;">5〜50 行。既定：50 行</td>
-</tr>
-<tr>
-<td style="text-align: left;">要約を作る間隔</td>
-<td style="text-align: left;">1〜120 分ごと。既定：2 分ごと</td>
-</tr>
-<tr>
 <td style="text-align: left;">出し方</td>
 <td style="text-align: left;"><code>$title</code> に見出し、<code>$summary</code> に要約が入ります。既定：<code>【$title】$summary</code></td>
 </tr>
@@ -7448,6 +7440,41 @@
 <tr>
 <td style="text-align: left;">切り替える間隔</td>
 <td style="text-align: left;">5〜2000 秒ごと。既定：20 秒ごと</td>
+</tr>
+</tbody>
+</table>
+<p><strong>まとめ方</strong></p>
+<div class="admonition info">
+<p class="admonition-title">この欄は 4 つのプラグインで共通です（v3.2.44～）</p>
+<p>OBS連携 WSv5・配信ソフト向けテキスト出力・Streamlabs / N Air 連携・Twitchチャット連携の、<strong>どの画面で変えても同じ値</strong>になります。</p>
+</div>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">項目</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">まとめる間隔</td>
+<td style="text-align: left;">1〜120 分ごと。既定：2</td>
+</tr>
+<tr>
+<td style="text-align: left;">まとめに使う行数</td>
+<td style="text-align: left;">5〜50 行。既定：50</td>
+</tr>
+<tr>
+<td style="text-align: left;">まとめの長さを決める</td>
+<td style="text-align: left;">タイトルとまとめを合わせた文字数の上限を、AI に伝えます。</td>
+</tr>
+<tr>
+<td style="text-align: left;">文字数の上限</td>
+<td style="text-align: left;">50～450字以内。AI はぴったりには守りません</td>
+</tr>
+<tr>
+<td style="text-align: left;">要約の指示を自分で書く</td>
+<td style="text-align: left;">AI への指示を自分の言葉にします。（既定：OFF）</td>
 </tr>
 </tbody>
 </table>
@@ -7521,7 +7548,7 @@
 </tr>
 <tr>
 <td style="text-align: left;">要約が出ない</td>
-<td style="text-align: left;">本体で ChatGPT が使える設定になっているか、「送り先のソース」を選んでいるかを確かめます</td>
+<td style="text-align: left;">本体の「プラグインで使うAIの種類」で AI を選んでいるか、「送り先のソース」を選んでいるかを確かめます</td>
 </tr>
 </tbody>
 </table>
