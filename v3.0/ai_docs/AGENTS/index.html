@@ -7587,7 +7587,7 @@ what people say is off until the user turns it on.</p>
 <tr>
 <td><code>ync_neo.apply_preset</code></td>
 <td>yes</td>
-<td>Apply a preset (the whole look at once; a restore point is kept)</td>
+<td>Apply a preset (the whole look at once)</td>
 </tr>
 <tr>
 <td><code>ync_neo.get_update_status</code></td>
@@ -7722,8 +7722,8 @@ that would open another approval window.</p>
 </ol>
 <h3 id="example-make-the-captions-bigger-and-stay-longer">Example: make the captions bigger and stay longer<a class="headerlink" href="#example-make-the-captions-bigger-and-stay-longer" title="Permanent link">&para;</a></h3>
 <ol>
-<li><code>ync_neo.get_settings</code> → <code>values.FontSize</code> (e.g. 48), <code>values.KeepTime</code> (ms), and <code>settable</code>.</li>
-<li><code>ync_neo.set_settings {values: {FontSize: 60, KeepTime: 8000}}</code> (approval). Send the same type as the current value.
+<li><code>ync_neo.get_settings</code> → <code>values.FontSize</code> (e.g. 48), <code>values.KeepTime</code> (seconds, 1-30), and <code>settable</code>.</li>
+<li><code>ync_neo.set_settings {values: {FontSize: 60, KeepTime: 8}}</code> (approval). Send the same type as the current value.
    Prefer <code>ync_neo.list_presets</code> / <code>ync_neo.apply_preset</code> when the user wants a different overall style.</li>
 <li><code>ync_get_displayed_caption</code> (if enabled) or ask the user to check OBS.</li>
 </ol>

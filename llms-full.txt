@@ -99,7 +99,7 @@ Read-only plugin actions are exposed automatically, except `<plugin>.get_status`
 | `ync_neo.get_settings` | – | Caption look settings (colors, fonts, sizes, outline, alignment, KeepTime, ruby, fitting…) and the `settable` keys. No secrets |
 | `ync_neo.set_settings` | yes | Change only the keys you pass (`{values: {FontSize: 60}}`), same path as applying a preset |
 | `ync_neo.list_presets` | – | Caption presets that fit the current template (built-in and the streamer's own) |
-| `ync_neo.apply_preset` | yes | Apply a preset (the whole look at once; a restore point is kept) |
+| `ync_neo.apply_preset` | yes | Apply a preset (the whole look at once) |
 | `ync_neo.get_update_status` | – | Running version and what the last update check found (stable / development / new major). Never downloads or installs |
 | `ync_neo.get_diagnostic_report` | – | Latest self-check (recognition, translation, outputs) |
 | `ync_neo.run_diagnostic_check` | yes | Run the self-check (translates a short sentence) |
@@ -181,8 +181,8 @@ The server also ships these as MCP prompts (`prompts/list`):
 
 ### Example: make the captions bigger and stay longer
 
-1. `ync_neo.get_settings` → `values.FontSize` (e.g. 48), `values.KeepTime` (ms), and `settable`.
-2. `ync_neo.set_settings {values: {FontSize: 60, KeepTime: 8000}}` (approval). Send the same type as the current value.
+1. `ync_neo.get_settings` → `values.FontSize` (e.g. 48), `values.KeepTime` (seconds, 1-30), and `settable`.
+2. `ync_neo.set_settings {values: {FontSize: 60, KeepTime: 8}}` (approval). Send the same type as the current value.
    Prefer `ync_neo.list_presets` / `ync_neo.apply_preset` when the user wants a different overall style.
 3. `ync_get_displayed_caption` (if enabled) or ask the user to check OBS.
 
