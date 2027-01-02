@@ -7409,7 +7409,7 @@ instead of writing that code.</p>
 <p>When <code>authRequired</code> is true, ask the user to press <strong>Copy with key</strong> in <em>MCP server → AI client setup</em> and paste it into
    their client's config themselves. Never ask them to paste the key into the chat.</p>
 <p>Without MCP, YNC Neo also has a local HTTP API (language, engine, mute, caption settings, plugin commands):
-see <a href="https://yukari-connect.app/v3.0/tech/tech_api_neo/">本体内蔵API</a> (Japanese). MCP is preferred: it adds the streamer's
+see <a href="https://nmori.github.io/yncneo-Docs/v3.0/tech/tech_api_neo/">本体内蔵API</a> (Japanese). MCP is preferred: it adds the streamer's
 approval, typed arguments and error hints.</p>
 <h2 id="first-call">First call<a class="headerlink" href="#first-call" title="Permanent link">&para;</a></h2>
 <p>Call <code>ync_get_context</code>. One call returns:</p>
@@ -7774,7 +7774,7 @@ recognition, translation, timing and delivery; you write only the part that is n
 <h3 id="a-plugin-c-net-10">A plugin (C#, .NET 10)<a class="headerlink" href="#a-plugin-c-net-10" title="Permanent link">&para;</a></h3>
 <ul>
 <li>The plugin SDK is not published yet. Existing plugins can be driven through MCP (<code>&lt;plugin&gt;.&lt;action&gt;</code>) or the
-  <a href="https://yukari-connect.app/v3.0/tech/tech_api_plugin/">plugin HTTP API</a> (Japanese).</li>
+  <a href="https://nmori.github.io/yncneo-Docs/v3.0/tech/tech_api_plugin/">plugin HTTP API</a> (Japanese).</li>
 <li>Hooks (<code>PostRecognition</code>, <code>PreTranslation</code>, <code>PostTranslation</code>, <code>UpdateText</code>, <code>onCommand</code>...) are found by public method
   name; do not block in them.</li>
 <li><strong>Typed actions become MCP tools automatically.</strong> Implement <code>public string DescribeActions()</code> and

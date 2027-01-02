@@ -32,7 +32,7 @@ YNC Neo exposes an MCP server (Streamable HTTP) through its **MCP server** plugi
    their client's config themselves. Never ask them to paste the key into the chat.
 
 Without MCP, YNC Neo also has a local HTTP API (language, engine, mute, caption settings, plugin commands):
-see [本体内蔵API](https://yukari-connect.app/v3.0/tech/tech_api_neo/) (Japanese). MCP is preferred: it adds the streamer's
+see [本体内蔵API](https://nmori.github.io/yncneo-Docs/v3.0/tech/tech_api_neo/) (Japanese). MCP is preferred: it adds the streamer's
 approval, typed arguments and error hints.
 
 ## First call
@@ -238,7 +238,7 @@ recognition, translation, timing and delivery; you write only the part that is n
 ### A plugin (C#, .NET 10)
 
 - The plugin SDK is not published yet. Existing plugins can be driven through MCP (`<plugin>.<action>`) or the
-  [plugin HTTP API](https://yukari-connect.app/v3.0/tech/tech_api_plugin/) (Japanese).
+  [plugin HTTP API](https://nmori.github.io/yncneo-Docs/v3.0/tech/tech_api_plugin/) (Japanese).
 - Hooks (`PostRecognition`, `PreTranslation`, `PostTranslation`, `UpdateText`, `onCommand`...) are found by public method
   name; do not block in them.
 - **Typed actions become MCP tools automatically.** Implement `public string DescribeActions()` and
