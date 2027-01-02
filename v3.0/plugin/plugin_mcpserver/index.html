@@ -7310,6 +7310,11 @@
 <li><strong>「例をコピー」</strong> で設定例を写し、そのクライアントの設定に貼り付けます</li>
 <li>接続キーが要るときは、例の中のキーは <code>&lt;接続キー&gt;</code> という仮の文字になります。<strong>「キー入りでコピー」</strong> を押すと、本物のキーに差し替えて写します</li>
 </ul>
+<p><strong>Claude Code</strong> では、次の 2 行でも登録できます。接続の設定に加えて、ゆかコネNEO の使い方を書いた手引き（スキル）も入ります（<a href="https://github.com/nmori/yncneo-agent-kit">配布元</a>）。</p>
+<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>plugin<span class="w"> </span>marketplace<span class="w"> </span>add<span class="w"> </span>nmori/yncneo-agent-kit
+claude<span class="w"> </span>plugin<span class="w"> </span>install<span class="w"> </span>ync-neo@ync-neo
+</code></pre></div>
+<p>上の設定例で登録済みなら、二重にならないよう、どちらか片方だけにしてください。接続キーを使うときは、設定例の「キー入りでコピー」のほうを使います。</p>
 <p>書く場所はクライアントごとに違います。<a href="../../tech/tech_api_neo/#mcp">AIアシスタント（MCP）からゆかコネを操作する</a> の「つなぎ方」の表をご覧ください。</p>
 <h3 id="_5">使えるツール<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
 <p>AI に使わせる機能を選びます。<strong>配信に乗るもの・利用料がかかるものは、必要なときだけ入れてください。</strong></p>

@@ -22,7 +22,14 @@ YNC Neo exposes an MCP server (Streamable HTTP) through its **MCP server** plugi
    - `%APPDATA%\YukarinetteConnector\mcp\endpoint.json` is written while the server is running. It contains `url`,
      `authRequired`, and, when no key is needed, a ready `claude mcp add ...` line. **It never contains the key.**
    - `GET http://127.0.0.1:8766/health` returns `{status, version, mcpPath, transport, authRequired, attachedToYnc}`.
-3. Register it, for example in Claude Code:
+3. Register it. In Claude Code, install the [plugin](https://github.com/nmori/yncneo-agent-kit) (this connection plus a skill):
+
+   ```sh
+   claude plugin marketplace add nmori/yncneo-agent-kit
+   claude plugin install ync-neo@ync-neo
+   ```
+
+   Or register only the connection (use one of the two, not both):
 
    ```sh
    claude mcp add --transport http ync-neo http://127.0.0.1:8766/mcp

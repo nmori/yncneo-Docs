@@ -12,6 +12,7 @@ First call: ync_get_context. Listening: ync_wait_for_utterance(after=cursor; omi
 
 - [YNC Neo for AI agents](https://nmori.github.io/yncneo-Docs/v3.0/ai_docs/AGENTS/): tools, listening, approval, error codes, recipes, safety model
 - [Full text for LLMs](https://nmori.github.io/yncneo-Docs/llms-full.txt): the same page as plain Markdown
+- [Claude Code plugin](https://github.com/nmori/yncneo-agent-kit): connection and skill; `claude plugin marketplace add nmori/yncneo-agent-kit`, then `claude plugin install ync-neo@ync-neo`
 - [Local HTTP API](https://nmori.github.io/yncneo-Docs/v3.0/tech/tech_api_neo/) (Japanese): language, engine, mute and caption settings without MCP
 
 ## Recipes (also served as MCP prompts)

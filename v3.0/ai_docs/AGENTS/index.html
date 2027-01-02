@@ -7402,8 +7402,12 @@ instead of writing that code.</p>
 <li><code>%APPDATA%\YukarinetteConnector\mcp\endpoint.json</code> is written while the server is running. It contains <code>url</code>,
      <code>authRequired</code>, and, when no key is needed, a ready <code>claude mcp add ...</code> line. <strong>It never contains the key.</strong></li>
 <li><code>GET http://127.0.0.1:8766/health</code> returns <code>{status, version, mcpPath, transport, authRequired, attachedToYnc}</code>.</li>
-<li>Register it, for example in Claude Code:</li>
+<li>Register it. In Claude Code, install the <a href="https://github.com/nmori/yncneo-agent-kit">plugin</a> (this connection plus a skill):</li>
 </ol>
+<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>plugin<span class="w"> </span>marketplace<span class="w"> </span>add<span class="w"> </span>nmori/yncneo-agent-kit
+claude<span class="w"> </span>plugin<span class="w"> </span>install<span class="w"> </span>ync-neo@ync-neo
+</code></pre></div>
+<p>Or register only the connection (use one of the two, not both):</p>
 <div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>ync-neo<span class="w"> </span>http://127.0.0.1:8766/mcp
 </code></pre></div>
 <p>When <code>authRequired</code> is true, ask the user to press <strong>Copy with key</strong> in <em>MCP server → AI client setup</em> and paste it into
